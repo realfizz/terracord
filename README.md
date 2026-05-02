@@ -1,15 +1,29 @@
 # terracord
 
-To install dependencies:
+Discord Infrastructure as TypeScript
+
+
+## Why Terracord?
+- No new language, it's typescript
+- State in repo, Commit it, diff it, rollback.
+- See changes before applying — `terracord plan`
+
+## Commands
 
 ```bash
-bun install
+terracord plan      # preview changes
+terracord apply     # apply changes
+terracord cleanup   # remove orphaned resources
+terracord destroy   # delete everything 
 ```
 
-To run:
 
-```bash
-bun run index.ts
-```
+## Requirements
 
-This project was created using `bun init` in bun v1.2.19. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+- Bun 
+- Discord bot token
+- Bot perms: MANAGE_CHANNELS, MANAGE_ROLES, MANAGE_GUILD, VIEW_CHANNEL
+
+## License
+
+MIT
